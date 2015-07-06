@@ -1,3 +1,3 @@
 Welcome to the language-pfm wiki!
 
-# Code Blocks & Inline Code 123 (███)
+# This is ä test of ÜTF-8 & Numb3rs (███)
